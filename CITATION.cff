@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or adapt app-studio, please credit it like this."
+title: "app-studio"
+type: software
+authors:
+  - given-names: Federico
+    family-names: Vietti
+    alias: effe-exe
+repository-code: "https://github.com/effe-exe/app-studio"
+license: CC-BY-4.0
+abstract: "A Claude Code skill that takes a product from brief to shipped build like a small design studio: research, art direction, a Figma file, a coded prototype, polish, QA and a graded, ship-ready repo."
+keywords:
+  - claude
+  - claude-code
+  - skill
+  - design
+  - figma
+  - ux
+  - prototyping
