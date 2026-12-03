@@ -26,7 +26,8 @@ Paste this into every brief that runs code or uses the browser:
 Goal: competitor teardown and market analysis for `<product>` (`<one-line description>`,
 audience `<audience>`, direction `<direction>`). Research with web search where memory is
 uncertain. For each of `<6-9 products>`: what it does, 2-4 COPY, 1-3 IMPROVE, where to
-DIVERGE. Then feature synthesis per core job, 5-8 retention patterns, positioning
+DIVERGE, citing specific screens from the catalogue pulls in `studio/references/` (caption
+lists attached: `<lists>`). Then feature synthesis per core job, 5-8 retention patterns, positioning
 one-pager. Write `studio/01-market-research.md`. Return a 10-line summary.
 
 ## Art director - direction
@@ -36,7 +37,8 @@ five lines (Product, Character, World, Moments, Signature) - no "clean, modern, 
 minimal, premium". Then exact hex palette with AA checks, one type family with full scale,
 radius / 4pt spacing / elevation scales, a visual spec for each core component and its
 states, icon set, where illustration or 3D appears, motion principles, 8-10 do/don't.
-Hard constraints: `<user rules>`. Write `studio/02-design-direction.md`. Return font,
+Hard constraints: `<user rules>`. Visual benchmark: the user's mood-board picks in
+`studio/references/moodboard/` (with `CREDITS.md`). Write `studio/02-design-direction.md`. Return font,
 accent hex, radius scale, 5-line summary.
 
 ## UI/UX lead - flows
@@ -77,7 +79,8 @@ Run `npm run build`. Return files written, one line each, and any gaps found.
 Project `<path>`. Add micro-interactions without changing logic, copy or layout: sheet
 drag-to-dismiss (scroll-aware), animated numbers, tab indicator via `layoutId`, screen and
 tab transitions, mount-only list staggers, press feedback, shared tokens in one file.
-Single-pass only, transform and opacity, honour reduced motion. You probably cannot see the
+Single-pass only, transform and opacity, honour reduced motion. References: `<catalogue
+motion picks with titles and files>` - take timing and choreography, not loops. You probably cannot see the
 result - say so. Return changes per file and anything skipped.
 
 ## UI/UX audit (by measurement)
@@ -120,5 +123,5 @@ verdict, ranked fixes, and what you couldn't assess and why.
 
 ---
 
-Part of app-studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
+Part of Ghost Studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
 Keep this credit in copies and adaptations.

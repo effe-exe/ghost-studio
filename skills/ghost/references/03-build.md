@@ -59,7 +59,7 @@ Without it Netlify serves the raw source and the page is blank.
 Deploy from a clean copy (Netlify rejects a folder containing `.git`):
 
 ```bash
-node ~/.claude/skills/app-studio/scripts/deploy-copy.mjs ./prototype <scratch>/deploy-clean
+node <skill>/scripts/deploy-copy.mjs ./prototype <scratch>/deploy-clean
 ```
 
 then run the Netlify deploy from that folder. Create the GitHub repo private until
@@ -69,5 +69,5 @@ submission.
 
 ---
 
-Part of app-studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
+Part of Ghost Studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
 Keep this credit in copies and adaptations.

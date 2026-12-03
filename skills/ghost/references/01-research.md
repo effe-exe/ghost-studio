@@ -25,17 +25,38 @@ best artefact in the pack. Make the verdicts land in the design later and point 
 
 ## 2. Competitor screenshots → `studio/references/<app>/`
 
-App Store web pages are unreliable to scrape. The iTunes Search API returns screenshot
-URLs directly:
+**Catalogue first** ([00-catalogue.md](00-catalogue.md)). Check which competitors are in it
+and pull the screens for the scenario's core jobs, then how every other app solves the
+same jobs:
 
 ```bash
-node ~/.claude/skills/app-studio/scripts/fetch-screenshots.mjs studio/references airbnb splitwise "tricount" tinder
+F=<skill>/scripts/find-refs.mjs
+node $F apps airbnb                                   # in the catalogue? which flows?
+node $F screens checkout --app airbnb --limit 20 --copy studio/references/airbnb
+node $F screens "split" bill --limit 20 --copy studio/references/market-split-bill
+```
+
+Give the research agent the caption lists so its COPY / IMPROVE / DIVERGE verdicts can
+name a specific screen. For apps not in the catalogue, the iTunes Search API returns
+App Store screenshot URLs directly (App Store web pages are unreliable to scrape):
+
+```bash
+node <skill>/scripts/fetch-screenshots.mjs studio/references airbnb splitwise "tricount" tinder
 ```
 
 Spot-check two images before using them. Desktop sites can be captured through the
 browser tools instead.
 
 ## 3. Art direction → `studio/02-design-direction.md`
+
+Before writing the spec, pull a mood board of 12-20 designs from the catalogue that fit the
+World and Character words, the industry and the theme, into `studio/references/moodboard/`:
+
+```bash
+node $F designs --tag Fintech --tag "Light mode" --section Sites --limit 20 --copy studio/references/moodboard
+```
+
+The user picks the ones that feel right; name them in the spec as the visual benchmark.
 
 Anchor it with unslop's five lines, derived from the product, never from trends:
 
@@ -80,9 +101,9 @@ Before the gate, read all three documents yourself:
   at a zero balance, so she never saw the payment screen) and plan how to show it.
 
 **Gate:** give the user a short digest of the direction, the screen list and the key
-decisions, and ask them to pick the hi-fi screens.
+decisions, show the mood board for their picks, and ask them to pick the hi-fi screens.
 
 ---
 
-Part of app-studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
+Part of Ghost Studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
 Keep this credit in copies and adaptations.

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Part of app-studio by Federico Vietti (github.com/effe-exe/app-studio), CC BY 4.0.
+// Part of Ghost Studio by Federico Vietti (github.com/effe-exe/ghost-studio), CC BY 4.0.
 // Copy a project to a clean folder for deployment. Netlify rejects uploads that contain
 // .git (including a worktree's .git file), so deploy from a copy without it.
 //

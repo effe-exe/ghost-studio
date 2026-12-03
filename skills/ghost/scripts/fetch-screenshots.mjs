@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Part of app-studio by Federico Vietti (github.com/effe-exe/app-studio), CC BY 4.0.
+// Part of Ghost Studio by Federico Vietti (github.com/effe-exe/ghost-studio), CC BY 4.0.
 // Download App Store screenshots for competitor research, via the iTunes Search API.
 // App Store web pages are unreliable to scrape; the API returns screenshot URLs directly.
 //

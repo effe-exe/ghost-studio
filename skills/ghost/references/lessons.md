@@ -127,5 +127,5 @@ parsing. One heredoc per command, or use the Write tool.
 
 ---
 
-Part of app-studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
+Part of Ghost Studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
 Keep this credit in copies and adaptations.

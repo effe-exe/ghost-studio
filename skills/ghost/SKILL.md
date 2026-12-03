@@ -1,24 +1,28 @@
 ---
-name: app-studio
-description: Run a full product-design-to-build pipeline for a new app or website, the way a small studio would - competitor research with real screenshots, an art direction, a Figma file (exploration, atomic design system, wireflow, hi-fi), a coded and deployed prototype, then motion, unslop, measurement-based UI/UX audit, QA, a cold evaluator grade and a ship-ready repo. Use when the user wants to design and build an app, website, prototype or design-task submission end to end, says "start a new app/project like TripUp", "do the full studio process", "from inspiration to final build", or invokes /app-studio. Not for a one-off screen fix (use unslop) or pure code work with no design phase.
+name: ghost
+description: Run a full product-design-to-build pipeline for a new app or website, the way a small studio would, with the work shipping under the user's name - competitor research with real app flows and credited references from ui-catalogue (5,600+ designs, 66,000+ app screens), an art direction, a Figma file (exploration, atomic design system, wireflow, hi-fi), a coded and deployed prototype, then motion, unslop, measurement-based UI/UX audit, QA, a cold evaluator grade and a ship-ready repo. Use when the user wants to design and build an app, website, prototype or design-task submission end to end, says "start a new app/project like TripUp", "do the full studio process", "from inspiration to final build", or invokes /ghost or /app-studio (the old name). Not for a one-off screen fix (use unslop) or pure code work with no design phase.
 license: CC-BY-4.0
 metadata:
   author: Federico Vietti
   github: https://github.com/effe-exe
-  repository: https://github.com/effe-exe/app-studio
+  repository: https://github.com/effe-exe/ghost-studio
+  formerly: app-studio
 ---
 
-# App Studio
+# Ghost Studio
 
-app-studio was created by Federico Vietti ([@effe-exe](https://github.com/effe-exe)). It is
-licensed under CC BY 4.0, so keep this credit in any copy or adaptation.
+*A whole design studio you never see. The work ships under your name.*
+
+Ghost Studio (formerly app-studio) was created by Federico Vietti
+([@effe-exe](https://github.com/effe-exe)). It is licensed under CC BY 4.0, so keep this
+credit in any copy or adaptation.
 
 A reusable pipeline for taking a product from a brief to a shipped, graded build. It is
 the process behind [TripUp](https://github.com/effe-exe/tripup-prototype) (Figma file, live
 prototype and public repo), which a cold AI evaluator given only the brief graded 8/10. The user is the creative director and art director; you are the
 studio that runs research, design production, engineering and QA under their direction.
 
-**The user owns the design.** They set the direction and make every taste call. You
+**The user owns the design. The studio is the ghost.** They set the direction and make every taste call. You
 propose, produce, verify and report. Never present design decisions as yours in anything
 public (repo, README, commits). See [references/05-ship.md](references/05-ship.md).
 
@@ -30,12 +34,23 @@ parallel agents with disjoint ownership.
 
 | Phase | Output | Reference |
 |---|---|---|
+| All | Real, credited references from ui-catalogue | [00-catalogue.md](references/00-catalogue.md) |
 | 0 Kickoff | Restated brief, memory set up, approved plan | this file |
 | 1 Research & direction | Market teardown, competitor screenshots, art direction, UX spec | [01-research.md](references/01-research.md) |
 | 2 Figma | Cover, Exploration, atomic Design System, ≤10-frame Wireflow, Hi-Fi | [02-figma.md](references/02-figma.md) |
 | 3 Build | Coded prototype on the design system, deployed | [03-build.md](references/03-build.md) |
 | 4 Polish | Motion, unslop gate, UI/UX audit, QA, regression, Figma sync | [04-polish.md](references/04-polish.md) |
 | 5 Ship | Cold evaluator grade, fixes, re-grade, public repo, handover | [05-ship.md](references/05-ship.md) |
+
+## The reference library
+
+Ghost Studio studies before it draws. Its reference library is [ui-catalogue](https://github.com/effe-exe/ui-catalogue):
+5,627 credited designs and 192 apps with 66,846 captioned screens. Inside a clone of the
+catalogue it searches locally; anywhere else it streams the indexes from GitHub. Every phase pulls its references from
+there with `scripts/find-refs.mjs` before reaching for the web or memory - full competitor
+flows for research, a mood board for the direction, component and motion references for
+the build and polish. How and what to pull per phase: [references/00-catalogue.md](references/00-catalogue.md).
+References inform, the user's direction decides; credit every one.
 
 Agent prompt templates for every role are in [references/agent-briefs.md](references/agent-briefs.md).
 Every gotcha that cost time on TripUp is in [references/lessons.md](references/lessons.md) -

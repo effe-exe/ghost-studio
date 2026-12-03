@@ -9,7 +9,7 @@ one Figma plan, ask which one.
 | Page | Contents |
 |---|---|
 | Cover | Title, one-line concept, chips for each section, device and font, **the live prototype URL as a clickable link** (add it once deployed - assessors open Figma first) |
-| 01 Exploration | Competitor screenshots grouped by app, each group with its COPY / IMPROVE / DIVERGE verdict |
+| 01 Exploration | Competitor flows grouped by app, each group with its COPY / IMPROVE / DIVERGE verdict; the user's mood-board picks; a credit line under every reference (from `CREDITS.md`) |
 | 02 Design System | Foundations → Atoms → Molecules → Organisms |
 | 03 Wireflow | ≤10 frames at native device size, connectors with step labels, an annotation card under each |
 | 04 Hi-Fi | The chosen screens at full fidelity |
@@ -46,6 +46,8 @@ move them into Exploration rows. Resize to the phone aspect and round the corner
   from the created frame, apply it as an image fill, then delete the temp frame.
 - Bind text to the text styles from the first node (wireframes often use auto line height
   and can't be bound later without reflow; hi-fi must be).
+- For component states and details, pull `find-refs.mjs designs --section "UI Elements"
+  --category <component>` and take ideas, not pixels.
 - Build from instances only. Promote any repeat to a component as you go.
 - Icons via `figma.createNodeFromSvg` with lucide paths, never emoji glyphs.
 
@@ -68,5 +70,5 @@ them with `createNodeFromSvg`.
 
 ---
 
-Part of app-studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
+Part of Ghost Studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
 Keep this credit in copies and adaptations.

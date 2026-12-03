@@ -15,6 +15,10 @@ A motion designer agent adds micro-interactions across the app: sheet drag-to-di
 transitions, mount-only list staggers, press feedback. Shared motion tokens in one file.
 Hard rule: single-pass, transform and opacity, nothing flashing.
 
+Give the agent 6-10 references first: `find-refs.mjs designs --section Motion` or
+`--tag "Micro interaction"` with the component words (sheet, tab, number, button). Read the
+descriptions, watch only the few that fit, and drop anything that loops or flashes.
+
 The motion designer cannot see its own work if the browser pane is hidden. **Ask the
 user to check motion on a real device** - it's the one thing no agent can verify.
 
@@ -23,7 +27,8 @@ user to check motion on a real device** - it's the one thing no agent can verify
 Run `/unslop` on the main screens in **polish mode**. The direction exists and is the
 user's; unslop should catch real slop (emoji, arbitrary spacing, inconsistent icons,
 hype copy, pulsing elements, fake-looking data) without re-deciding the direction.
-Collect any conflict with a deliberate choice and ask the user.
+Collect any conflict with a deliberate choice and ask the user. Compare the screens with
+the mood-board picks in `studio/references/moodboard/`, not with taste alone.
 
 ## 4. UI/UX audit by measurement
 
@@ -61,5 +66,5 @@ anything earlier sweeps broke, and confirm zero emoji in the file.
 
 ---
 
-Part of app-studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
+Part of Ghost Studio by Federico Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0.
 Keep this credit in copies and adaptations.
