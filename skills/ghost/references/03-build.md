@@ -2,7 +2,8 @@
 
 Read [lessons.md](lessons.md) and [web-guidance.md](web-guidance.md) first.
 For a landing page or showcase, also read [landing-techniques.md](landing-techniques.md)
-and check [components/](../components/README.md) before building an effect by hand.
+and check [components/](../components/README.md) before building an effect by hand. If the
+direction calls for 3D, moving light or scroll scenes, see [outside-skills.md](outside-skills.md).
 
 ## Scaffold it yourself, then fan out
 
