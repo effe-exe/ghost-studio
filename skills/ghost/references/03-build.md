@@ -1,6 +1,6 @@
 # Phase 3 - Build
 
-Read [lessons.md](lessons.md) first.
+Read [lessons.md](lessons.md) and [web-guidance.md](web-guidance.md) first.
 
 ## Scaffold it yourself, then fan out
 
@@ -23,7 +23,8 @@ shared files:
    Add a dev-only hook (`if (import.meta.env.DEV) window.__app = {...}`) and an action
    log for testing.
 7. **The component library** (`src/components/ui.tsx`) - the code twin of the design
-   system: same names, same states.
+   system: same names, same states. Look up the native pattern for each interactive
+   component in Modern Web Guidance before writing it.
 8. **The app shell**: a phone frame at native size on desktop
    (`box-content` so the border doesn't eat the screen), full-bleed on phones.
 9. **Stub files** for every screen and sheet, already imported and rendered, so each

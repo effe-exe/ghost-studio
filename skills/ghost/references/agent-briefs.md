@@ -19,6 +19,15 @@ Paste this into every brief that runs code or uses the browser:
 > screenshots; verify with `window.<hook>` and DOM queries. `javascript_tool` shares one
 > scope - use `window.__x`, never re-declare a `const`. Say what you couldn't verify.
 
+Paste this into every brief that writes UI code (developers, motion, audit):
+
+> WEB GUIDANCE: before writing a UI pattern or adding a client-side library, run
+> `npx -y modern-web-guidance@latest search "<2-5 English words>" --telemetry=false`, then
+> `retrieve "<id>"` with the same flag for the guides that fit. Follow their fallbacks for
+> browser target `<target>`. The design spec and STUDIO RULES win any conflict. Native
+> dialogs and popovers escape the phone frame; keep sheets inside it. Return the guides
+> used, or say that the tool could not run.
+
 ---
 
 ## Marketing / research
@@ -88,7 +97,9 @@ result - say so. Return changes per file and anything skipped.
 Project `<path>`, dev server `<url>`, hook `window.<hook>`. For every screen and sheet in
 every state, measure: frame overflow, descendants outside the frame, text clipping,
 content hidden under the tab bar, tap targets ≥44px, AA contrast, consistent margins and
-padding, exact device size. Fix surgically. Return a table: surface / issue / severity /
+padding, exact device size. Then run
+`npx -y modern-web-guidance@latest legacy-scan ./src --json --telemetry=false` and check each
+finding against its `keepWhen` / `dropWhen` notes. Fix surgically. Return a table: surface / issue / severity /
 fix, and a verdict.
 
 ## QA - functional

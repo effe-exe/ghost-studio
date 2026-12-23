@@ -18,6 +18,7 @@ Hard rule: single-pass, transform and opacity, nothing flashing.
 Give the agent 6-10 references first: `find-refs.mjs designs --section Motion` or
 `--tag "Micro interaction"` with the component words (sheet, tab, number, button). Read the
 descriptions, watch only the few that fit, and drop anything that loops or flashes.
+For how to build each one, search [Modern Web Guidance](web-guidance.md).
 
 The motion designer cannot see its own work if the browser pane is hidden. **Ask the
 user to check motion on a real device** - it's the one thing no agent can verify.
@@ -42,6 +43,9 @@ Not by eye. For every screen and sheet, in every state:
 - Text contrast AA (no body text in the lightest neutral)
 - Consistent margins, card padding and gaps across screens
 - The phone frame is exactly the device size
+
+Then run the Modern Web Guidance scan on `src` ([web-guidance.md](web-guidance.md)), check
+each finding before acting on it, and fix the real ones.
 
 ## 5. QA functional sweep
 
