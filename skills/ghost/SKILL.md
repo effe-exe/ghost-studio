@@ -36,6 +36,8 @@ parallel agents with disjoint ownership.
 |---|---|---|
 | All | Real, credited references from ui-catalogue | [00-catalogue.md](references/00-catalogue.md) |
 | 3, 4 | Current browser features, support and fallbacks from Modern Web Guidance | [web-guidance.md](references/web-guidance.md) |
+| 1, 3, 4 | Landing page techniques: hero, type, motion, blur, steps, and what to avoid | [landing-techniques.md](references/landing-techniques.md) |
+| 3, 4 | Nine ready-made components to copy in: image tunnel, rising text, printed images, steps and more | [components/](components/README.md) |
 | 0 Kickoff | Restated brief, memory set up, approved plan | this file |
 | 1 Research & direction | Market teardown, competitor screenshots, art direction, UX spec | [01-research.md](references/01-research.md) |
 | 2 Figma | Cover, Exploration, atomic Design System, ≤10-frame Wireflow, Hi-Fi | [02-figma.md](references/02-figma.md) |
