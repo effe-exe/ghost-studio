@@ -24,11 +24,16 @@ text entrance and one hover detail, and keep the rest still.
 | Content that dissolves at the screen's edge | Progressive blur | Medium: GPU |
 | Small life in the navigation | Letter roll | Low |
 | An illustration or painting worth a closer look | Drawing under the paint | Low |
-| A story told in distinct scenes | Scroll chapters | High: every scene is designed |
+| A painting or a textured photo that should feel close | Moving light, `<paint-light>` | Medium: WebGL |
+| A drawing that appears as if someone made it | Ink, `<ink-in>` | Medium: WebGL, once |
+| One dramatic change between two pictures | Burn, `<burn-swap>` | Medium: WebGL, once |
+| One paragraph that deserves slow reading | Words that darken on scroll, `<scrub-text>` | Low |
+| A grid of cards on a dark page | Light on the edges, `<edge-light>` | Low |
+| A story told in distinct scenes | Scroll chapters, `<scroll-scenes>` | High: every scene is designed |
 | A closing section that shows range | Drifting image wall | Medium |
 | A strong end to a pale page | Dark footer with one light source | Low to high |
 
-**Ready-made versions** of all of these except scroll chapters are in [components/](../components/README.md): copy the
+**Ready-made versions** of all of these are in [components/](../components/README.md): copy the
 file, then restyle it with the project's tokens. The snippets below explain the mechanics,
 for when a component doesn't fit.
 
@@ -286,11 +291,21 @@ function sceneAt(y, scenes) {                // y = scrolled distance / window h
 - Let scenes rest longer than they move. People read while nothing travels.
 - Never capture the wheel or force snapping; keys, touch and find-in-page stop working.
 - Scenes off stage get `inert` as well as being hidden, so nobody tabs into them.
-- With reduced motion, scenes cross-fade or simply follow each other down the page.
+- With reduced motion, or a scene too tall for the window, they simply follow each other down the page.
 - Test forward, backward, a jump to the end and a refresh halfway. All four must agree.
 
+`<scroll-scenes>` does all of this. To plan the story itself, use [scroll-stories.md](scroll-stories.md).
 Adapted from the approach in Meng To's
 [horizontal-scroll-scenes](https://github.com/MengTo/Skills) (MIT), which goes much further.
+
+### Light, ink and fire
+
+Three effects that act on a picture, so the picture has to be good first. Use one per page.
+
+- **Moving light** suits visible brushwork, cloth, stone and paper. The relief is guessed from the
+  picture's light and dark, which is subtle by design; supply a normal map for a real surface.
+- **Ink** suits line drawings on an empty ground. It plays once, when it comes into view.
+- **Fire** is a statement: before and after, old and new. Only on a press, never on a timer.
 
 ## Where this meets the Studio rules
 

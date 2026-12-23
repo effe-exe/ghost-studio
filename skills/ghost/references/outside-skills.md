@@ -5,13 +5,18 @@ by Meng To ([DesignCode](https://designcode.io)), MIT licence: about 300 skills 
 3D, games and video. None of its files are included here. Bring in one, for one job, when the
 direction already calls for it.
 
+Look in [components/](../components/README.md) and the guides in this folder first: moving light, ink,
+burning, sideways scenes, 3D basics and small games are covered there. Borrow for what goes further.
+
 | The direction calls for | Borrow | Watch for |
 |---|---|---|
-| Light that moves over a painting | `3d/relight-painted-surfaces` | three.js; needs depth, normal and roughness maps |
-| A drawing that inks itself in on scroll | `web-design/paint-ink-on-scroll` | A transparent drawing, and a brush path written for it |
-| Chapters that travel sideways | `web-design/horizontal-scroll-scenes` | A very tall page; plan the phone version first |
+| Light over a painting with true depth | `3d/relight-painted-surfaces` | three.js; needs depth, normal and roughness maps |
 | One 3D place the visitor scrolls through | `web-design/build-threejs-scroll-worlds` | The heaviest option: a project in itself |
 | A 3D object that breaks into grains | `3d/hover-particle-dissolve` | Fewer grains on phones |
+| Glass panels that truly bend what is behind | `ui/refract-liquid-glass` | The backdrop must be a texture; check text contrast |
+| A set of SVG illustrations in one hand | one of the styles in `illustration/` | Fixed palettes: replace them with the project's |
+| A pixel-art action game | `game-development/pixel-game` | Built around sword combat; keep the loop and feel, change the rest |
+| A voiced one-minute explainer film | `media/html-explainer-video` | Assembles in one particular video editor; ffmpeg can do the join instead |
 
 ## How to borrow
 
