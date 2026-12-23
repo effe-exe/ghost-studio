@@ -89,7 +89,8 @@ Project `<path>`. Add micro-interactions without changing logic, copy or layout:
 drag-to-dismiss (scroll-aware), animated numbers, tab indicator via `layoutId`, screen and
 tab transitions, mount-only list staggers, press feedback, shared tokens in one file.
 Single-pass only, transform and opacity, honour reduced motion. References: `<catalogue
-motion picks with titles and files>` - take timing and choreography, not loops. On a
+motion picks with titles and files>` - take timing and choreography, not loops. Finish with
+`scripts/motion-check.js` from the skill folder and report what still runs unseen. On a
 landing page, also read `references/landing-techniques.md` in the skill folder. You probably cannot see the
 result - say so. Return changes per file and anything skipped.
 
@@ -122,6 +123,14 @@ File `<key>`. Bring hi-fi and wireflow in line with the shipped app at `<path>` 
 `<list of drift>`. Use the app's real assets where possible (render them from the app's
 own dependencies). Repair anything earlier sweeps broke. Confirm zero emoji across all
 pages with a broad codepoint regex. Return changes with node IDs.
+
+## Originality check
+
+Compare the shipped build at `<path>` / `<url>` with every reference in `studio/references/`
+(with `CREDITS.md`) and `<other links>`. Follow `references/originality-check.md` in the skill
+folder: words, names and marks, numbers, pictures, fonts and icons, layout and motion. Report
+only; don't fix. Return a table (level / where in our build / where in the reference / what
+to replace), the asset list with licences, and everything you could not check.
 
 ## Cold evaluator
 

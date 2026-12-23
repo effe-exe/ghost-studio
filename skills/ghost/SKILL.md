@@ -37,13 +37,16 @@ parallel agents with disjoint ownership.
 | All | Real, credited references from ui-catalogue | [00-catalogue.md](references/00-catalogue.md) |
 | 3, 4 | Current browser features, support and fallbacks from Modern Web Guidance | [web-guidance.md](references/web-guidance.md) |
 | 1, 3, 4 | Landing page techniques: hero, type, motion, blur, steps, and what to avoid | [landing-techniques.md](references/landing-techniques.md) |
-| 3, 4 | Nine ready-made components to copy in: image tunnel, rising text, printed images, steps and more | [components/](components/README.md) |
+| 1 | What a landing page has to say, and in what order | [landing-content.md](references/landing-content.md) |
+| 3, 4 | Ten ready-made components to copy in: image tunnel, rising text, printed images, a drawing under the paint and more | [components/](components/README.md) |
+| 3, 4 | Specialist skills to borrow for 3D, painted light and scroll scenes | [outside-skills.md](references/outside-skills.md) |
+| 5 | Proof that references informed the work and weren't copied | [originality-check.md](references/originality-check.md) |
 | 0 Kickoff | Restated brief, memory set up, approved plan | this file |
 | 1 Research & direction | Market teardown, competitor screenshots, art direction, UX spec | [01-research.md](references/01-research.md) |
 | 2 Figma | Cover, Exploration, atomic Design System, ≤10-frame Wireflow, Hi-Fi | [02-figma.md](references/02-figma.md) |
 | 3 Build | Coded prototype on the design system, deployed | [03-build.md](references/03-build.md) |
 | 4 Polish | Motion, unslop gate, UI/UX audit, QA, regression, Figma sync | [04-polish.md](references/04-polish.md) |
-| 5 Ship | Cold evaluator grade, fixes, re-grade, public repo, handover | [05-ship.md](references/05-ship.md) |
+| 5 Ship | Originality check, cold evaluator grade, fixes, re-grade, public repo, handover | [05-ship.md](references/05-ship.md) |
 
 ## The reference library
 
@@ -119,7 +122,8 @@ Studio defaults. They apply to every project unless the user says otherwise.
 - **Faces must be identifiable.** Generated avatars carry a name wherever a person has to
   be recognised or picked.
 - **Real content, never lorem ipsum.** Plausible names, places, amounts, and maths that
-  adds up.
+  adds up. Sample data inside a demo is fine; invented customers, quotes, ratings or
+  results presented as proof are not.
 - **Native device dimensions.** On a real phone, hide the fake status bar and home
   indicator and use safe-area insets; the desktop view shows a device frame.
 
