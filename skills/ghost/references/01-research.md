@@ -45,7 +45,13 @@ node <skill>/scripts/fetch-screenshots.mjs studio/references airbnb splitwise "t
 ```
 
 Spot-check two images before using them. Desktop sites can be captured through the
-browser tools instead.
+browser tools instead. Don't trust a single full-page screenshot: images that load on scroll
+come out blank. Scroll to the bottom once, go back up, then capture one window at a time,
+waiting about two seconds at each stop. Reject any capture with empty bands.
+
+For a motion reference, a still says little. If the user sends a video, pull a frame every
+half second with `ffmpeg -i ref.mp4 -vf fps=2 frames/%03d.jpg`, and more around each
+transition. Write down what moves, in what order, for how long, and what triggers it.
 
 ## 3. Art direction → `studio/02-design-direction.md`
 
@@ -58,7 +64,8 @@ node $F designs --tag Fintech --tag "Light mode" --section Sites --limit 20 --co
 
 The user picks the ones that feel right; name them in the spec as the visual benchmark.
 
-For a landing page, showcase or catalogue, read [landing-techniques.md](landing-techniques.md)
+For a landing page, showcase or catalogue, settle what it says with
+[landing-content.md](landing-content.md), then read [landing-techniques.md](landing-techniques.md)
 and propose one signature moment from it, or none, with the reason.
 
 Anchor it with unslop's five lines, derived from the product, never from trends:

@@ -1,5 +1,10 @@
 # Phase 5 - Ship
 
+## Check it is ours
+
+Run [originality-check.md](originality-check.md) first. Fix every **Stop** and **Redo**
+before grading, and keep its asset list for the README credits.
+
 ## Grade it cold
 
 Launch the cold evaluator (brief in [agent-briefs.md](agent-briefs.md)). It gets the
