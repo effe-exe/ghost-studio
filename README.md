@@ -28,7 +28,7 @@ built in under a week. A cold evaluator that saw only the brief graded it 8/10.
 | 2 Figma | Cover, an exploration board with credits, an atomic design system with every component state, a wireflow of ten frames or fewer, hi-fi screens |
 | 3 Build | A React prototype built on that design system, with native browser patterns checked against [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance), deployed |
 | 4 Polish | Motion from real references, an [unslop](https://github.com/heydamir/unslop) check against your mood board, a UI/UX audit by measurement, QA, regression QA, Figma synced to what shipped |
-| 5 Ship | A cold evaluator grade against the brief, fixes, a second grade, a public repo with a demo script and credits |
+| 5 Ship | An originality check, a cold evaluator grade against the brief, fixes, a second grade, a public repo with a demo script and credits |
 
 Every phase ends at a gate: the studio shows you what it made and waits for your go.
 The crew is a team of agents (research, art direction, UX, developers who each own their
@@ -92,13 +92,17 @@ skills/ghost/
     ...
     05-ship.md
     web-guidance.md         when and how to use Modern Web Guidance
+    landing-content.md      what a landing page has to say, and in what order
     landing-techniques.md   how image-led landing pages get their feel, with recipes
+    originality-check.md    proof that references informed the work and weren't copied
+    outside-skills.md       specialist skills to borrow, and how to do it safely
     agent-briefs.md         prompt templates for every agent role
     lessons.md              every trap that cost time on TripUp, with the fix
-  components/               nine ready-made web components, with a demo page
+  components/               ten ready-made web components, with a demo page
   scripts/
     find-refs.mjs           search designs, app screens and apps; save with credits
     fetch-screenshots.mjs   App Store screenshots, for apps not in the catalogue
+    motion-check.js         finds animations that run off screen or never stop
     deploy-copy.mjs         a clean project copy that Netlify will accept
 ```
 
@@ -108,9 +112,9 @@ and hardcoded data that broke the moment the product changed.
 
 ## Components
 
-`skills/ghost/components/` holds nine pieces you can copy into any project, one file each and
+`skills/ghost/components/` holds ten pieces you can copy into any project, one file each and
 no dependencies: a curved image tunnel, rising and rolling text, tinted cards, two-ink photo
-prints, self-playing steps, a sliding image wall, a soft page edge and a glowing footer.
+prints, a drawing under the paint, self-playing steps, a sliding image wall, a soft page edge and a glowing footer.
 `npx serve skills/ghost/components` opens the demo; the
 [components README](skills/ghost/components/README.md) lists every tag.
 
@@ -139,6 +143,11 @@ of its files are included here.
 `landing-techniques.md` comes from studying the public pages of
 [HorizonX](https://horizonx.so/). It is described in our own words with original code; none
 of the site's code, text or images are included, and the project is not affiliated with it.
+
+The motion check, the originality check, scroll chapters and the drawing under the paint were
+informed by [MengTo/Skills](https://github.com/MengTo/Skills) by Meng To, MIT. They are written
+in our own words with our own code; none of its files are included. `outside-skills.md` lists
+five of its skills worth borrowing.
 
 References come from [ui-catalogue](https://github.com/effe-exe/ui-catalogue). Every
 design there belongs to its creator and every app screen to the company that makes the

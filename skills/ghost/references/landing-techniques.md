@@ -23,10 +23,12 @@ text entrance and one hover detail, and keep the rest still.
 | To explain a process in one screen | Self-advancing steps | Medium |
 | Content that dissolves at the screen's edge | Progressive blur | Medium: GPU |
 | Small life in the navigation | Letter roll | Low |
+| An illustration or painting worth a closer look | Drawing under the paint | Low |
+| A story told in distinct scenes | Scroll chapters | High: every scene is designed |
 | A closing section that shows range | Drifting image wall | Medium |
 | A strong end to a pale page | Dark footer with one light source | Low to high |
 
-**Ready-made versions** of all of these are in [components/](../components/README.md): copy the
+**Ready-made versions** of all of these except scroll chapters are in [components/](../components/README.md): copy the
 file, then restyle it with the project's tokens. The snippets below explain the mechanics,
 for when a component doesn't fit.
 
@@ -250,6 +252,45 @@ from assistive tech, and use three columns on phones, six on desktop.
 A pale page ends in black, with one grainy glow like a horizon. Contrast does the work: it
 appears once. A radial gradient plus a small noise image is enough; the grain also hides
 banding. A shader is only worth it if the light responds to something.
+
+### Drawing under the paint
+
+Brush over a painting and its pencil drawing appears, then the colour flows back. It rewards
+curiosity and says how the picture was made, so it suits art, craft and food. It adds nothing
+to a stock photo.
+
+- The picture and the drawing share one crop, or the lines slide against the paint.
+- Space the brush marks by distance, not time, so quick and slow strokes look alike.
+- Stop drawing frames when the last mark has dried.
+- A visible button shows the whole drawing, for keyboards and touch.
+
+`<sketch-reveal>` makes the drawing from the picture. For a hero, a real drawing is better.
+Idea seen in Meng To's [reveal-ink-on-hover](https://github.com/MengTo/Skills) (MIT); the
+method and code here are our own.
+
+### Scroll chapters
+
+The page stays in place while scrolling moves through scenes. Most versions break on refresh,
+the back button or a dragged scrollbar, because they count wheel movements. Work out the
+scene from the scroll position every time instead, and store nothing:
+
+```js
+const HOLD = 1.15, MOVE = .85;               // screens spent resting in a scene, and crossing
+function sceneAt(y, scenes) {                // y = scrolled distance / window height
+  const span = HOLD + MOVE, i = Math.min(scenes - 1, Math.floor(y / span)), rest = y - i * span;
+  return { scene: i, hold: Math.min(1, rest / HOLD),
+           move: i === scenes - 1 ? 0 : Math.min(1, Math.max(0, (rest - HOLD) / MOVE)) };
+}
+```
+
+- Let scenes rest longer than they move. People read while nothing travels.
+- Never capture the wheel or force snapping; keys, touch and find-in-page stop working.
+- Scenes off stage get `inert` as well as being hidden, so nobody tabs into them.
+- With reduced motion, scenes cross-fade or simply follow each other down the page.
+- Test forward, backward, a jump to the end and a refresh halfway. All four must agree.
+
+Adapted from the approach in Meng To's
+[horizontal-scroll-scenes](https://github.com/MengTo/Skills) (MIT), which goes much further.
 
 ## Where this meets the Studio rules
 

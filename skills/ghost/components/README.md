@@ -1,6 +1,6 @@
 # Components
 
-Nine ready-made pieces for sites and landing pages. Each is one JavaScript file that defines
+Ten ready-made pieces for sites and landing pages. Each is one JavaScript file that defines
 a custom element: no dependencies, no build step. Written from scratch for Ghost Studio.
 
 | Tag | What it does | Good for |
@@ -10,6 +10,7 @@ a custom element: no dependencies, no build step. Written from scratch for Ghost
 | `<roll-text>` | A link's letters roll over on hover and focus | Navigation, short links |
 | `<tint-card>` | The caption takes a faint tint from the image; optional video on hover | Grids of very different images |
 | `<print-image>` | A photo in two inks (dots, dither, lines) with a lens onto the original | Editorial images, covers |
+| `<sketch-reveal>` | Brush over a picture to uncover the pencil drawing under it | Paintings, illustration, craft, food |
 | `<auto-steps>` | Steps that play one at a time beside a live scene | "How it works" |
 | `<image-wall>` | Columns of images that pass each other on scroll | A closing section |
 | `<edge-blur>` | The page melts into the edge of the window | Galleries, short pages |
@@ -17,7 +18,7 @@ a custom element: no dependencies, no build step. Written from scratch for Ghost
 
 ## See them
 
-`index.html` shows all nine. Browsers block modules opened as plain files, so serve the folder:
+`index.html` shows all ten. Browsers block modules opened as plain files, so serve the folder:
 
 ```bash
 npx serve skills/ghost/components
@@ -34,7 +35,7 @@ npx serve skills/ghost/components
    the tag declared in `JSX.IntrinsicElements`.
 
 Restyle before shipping: colours, radius, height and type come from the project's tokens,
-not from the demo. Use two or three on a page, not all nine
+not from the demo. Use two or three on a page, not all ten
 ([landing-techniques.md](../references/landing-techniques.md) says how to choose).
 
 ## What they all do

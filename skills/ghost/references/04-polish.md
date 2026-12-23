@@ -24,12 +24,23 @@ On a landing page, take tokens and recipes from [landing-techniques.md](landing-
 The motion designer cannot see its own work if the browser pane is hidden. **Ask the
 user to check motion on a real device** - it's the one thing no agent can verify.
 
+**Then check what never stops.** Motion nobody can see still drains the battery. On the
+running site, load `scripts/motion-check.js` into the page and call `await motionCheck()`. It
+visits five points down the page and lists animations running off screen, animations that
+never end, and frame loops still going while the page is idle. Aim for an empty list and 0
+frames. Pause CSS animations with an `IntersectionObserver`; for a canvas, cancel its
+`requestAnimationFrame`, because pausing CSS doesn't stop it. Then move between screens ten
+times and count the page's elements and canvases: a number that keeps climbing is a leak.
+
 ## 3. unslop gate
 
 Run `/unslop` on the main screens in **polish mode**. The direction exists and is the
 user's; unslop should catch real slop (emoji, arbitrary spacing, inconsistent icons,
 hype copy, pulsing elements, fake-looking data) without re-deciding the direction.
-Collect any conflict with a deliberate choice and ask the user. Compare the screens with
+Collect any conflict with a deliberate choice and ask the user.
+For anything it flags, name the job the element does and imagine it gone. If nothing is
+lost, delete it. If something is, make the smallest fix with what the system already has;
+don't swap one effect for another. Compare the screens with
 the mood-board picks in `studio/references/moodboard/`, not with taste alone.
 
 ## 4. UI/UX audit by measurement
