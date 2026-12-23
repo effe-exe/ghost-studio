@@ -2,6 +2,8 @@
 
 # Ghost Studio
 
+[![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/effe-exe-ghost/badge)](https://www.skillsdirectory.com/skills/effe-exe-ghost)
+
 A Claude Code skill that runs a whole design studio for you: research, art direction, a
 Figma file, a coded prototype, polish, QA and a graded, ship-ready repo. You direct.
 The studio works unseen, and the design ships under your name.
