@@ -24,7 +24,7 @@ built in under a week. A cold evaluator that saw only the brief graded it 8/10.
 | 0 Kickoff | The brief restated, open questions asked once, an approved plan |
 | 1 Research and direction | Real competitor flows from the catalogue, a teardown with copy / improve / diverge verdicts on specific screens, a mood board you curate, an art direction with exact tokens, a UX spec with real content and maths that adds up |
 | 2 Figma | Cover, an exploration board with credits, an atomic design system with every component state, a wireflow of ten frames or fewer, hi-fi screens |
-| 3 Build | A React prototype built on that design system, deployed |
+| 3 Build | A React prototype built on that design system, with native browser patterns checked against [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance), deployed |
 | 4 Polish | Motion from real references, an [unslop](https://github.com/heydamir/unslop) check against your mood board, a UI/UX audit by measurement, QA, regression QA, Figma synced to what shipped |
 | 5 Ship | A cold evaluator grade against the brief, fixes, a second grade, a public repo with a demo script and credits |
 
@@ -74,7 +74,8 @@ original post.
 - [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, installed as its own
   skill, for the Phase 4 check
 - The Netlify MCP server or CLI, and the GitHub CLI, for deployment
-- Node 18 or later, for the helper scripts
+- Node 22 or later. The helper scripts run on 18, but Modern Web Guidance, which the studio
+  calls with `npx` in Phases 3 and 4, needs 22
 
 Without Figma it still runs research, build, polish and QA.
 
@@ -88,6 +89,7 @@ skills/ghost/
     01-research.md          one guide per phase, 01 to 05
     ...
     05-ship.md
+    web-guidance.md         when and how to use Modern Web Guidance
     agent-briefs.md         prompt templates for every agent role
     lessons.md              every trap that cost time on TripUp, with the fix
   scripts/
@@ -116,6 +118,11 @@ Claude Code.
 Phase 4 uses [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky
 ([@heydamir](https://x.com/heydamir)), CC BY 4.0. unslop is installed separately; none of
 its files are included here.
+
+Phases 3 and 4 use
+[Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) by Google Chrome
+and contributors, code under Apache 2.0 and guides under CC BY 4.0. It runs from npm; none
+of its files are included here.
 
 References come from [ui-catalogue](https://github.com/effe-exe/ui-catalogue). Every
 design there belongs to its creator and every app screen to the company that makes the

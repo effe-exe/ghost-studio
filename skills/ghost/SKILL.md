@@ -35,6 +35,7 @@ parallel agents with disjoint ownership.
 | Phase | Output | Reference |
 |---|---|---|
 | All | Real, credited references from ui-catalogue | [00-catalogue.md](references/00-catalogue.md) |
+| 3, 4 | Current browser features, support and fallbacks from Modern Web Guidance | [web-guidance.md](references/web-guidance.md) |
 | 0 Kickoff | Restated brief, memory set up, approved plan | this file |
 | 1 Research & direction | Market teardown, competitor screenshots, art direction, UX spec | [01-research.md](references/01-research.md) |
 | 2 Figma | Cover, Exploration, atomic Design System, ≤10-frame Wireflow, Hi-Fi | [02-figma.md](references/02-figma.md) |
@@ -70,6 +71,7 @@ Every gotcha that cost time on TripUp is in [references/lessons.md](references/l
    - Stack and hosting (default: React + Vite + TypeScript + Tailwind v4 + framer-motion +
      lucide-react, Netlify, GitHub repo)
    - Which Figma team/plan if they have more than one
+   - Browser support target, if the product has one (default: Baseline Widely available)
    - Deadline and usage budget, so phases can be paced
    - Which screens get hi-fi treatment (ask this once the screen list exists)
 4. **Enter plan mode**, write the phase plan with the team roles below, and get approval.
@@ -145,6 +147,21 @@ as its own skill. Use it in two places:
   because a deliberate direction already exists. Some of its defaults will conflict with
   choices the user made on purpose (heavy display weights, all-pill buttons, an icon for
   AI). Do not let it override those: list each conflict and let the user decide.
+
+## Using Modern Web Guidance
+
+[Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) by Google Chrome
+(code Apache 2.0, guides CC BY 4.0) gives coding agents tested guides on native browser
+features, their support and their fallbacks. It runs with `npx`, nothing to install. How and
+when: [references/web-guidance.md](references/web-guidance.md).
+
+- **Phase 3** - search it before building any UI pattern or adding a client-side library,
+  and retrieve the guides that fit.
+- **Phase 4** - use it for the motion pass, and scan the finished code in the audit.
+
+It decides how things are built, never how they look: the user's direction and the Studio
+rules win any conflict. If it can't run (no network, Node older than 22), say so in the
+phase report and carry on.
 
 ## Verification you can trust
 
