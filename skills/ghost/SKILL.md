@@ -38,8 +38,7 @@ parallel agents with disjoint ownership.
 | 3, 4 | Current browser features, support and fallbacks from Modern Web Guidance | [web-guidance.md](references/web-guidance.md) |
 | 1, 3, 4 | Landing page techniques: hero, type, motion, blur, steps, and what to avoid | [landing-techniques.md](references/landing-techniques.md) |
 | 1 | What a landing page has to say, and in what order | [landing-content.md](references/landing-content.md) |
-| 3, 4 | Ten ready-made components to copy in: image tunnel, rising text, printed images, a drawing under the paint and more | [components/](components/README.md) |
-| 3, 4 | Specialist skills to borrow for 3D, painted light and scroll scenes | [outside-skills.md](references/outside-skills.md) |
+| 3, 4 | Sixteen ready-made components to copy in: image tunnel, rising text, moving light, scroll scenes and more | [components/](components/README.md) |
 | 5 | Proof that references informed the work and weren't copied | [originality-check.md](references/originality-check.md) |
 | 0 Kickoff | Restated brief, memory set up, approved plan | this file |
 | 1 Research & direction | Market teardown, competitor screenshots, art direction, UX spec | [01-research.md](references/01-research.md) |
@@ -47,6 +46,21 @@ parallel agents with disjoint ownership.
 | 3 Build | Coded prototype on the design system, deployed | [03-build.md](references/03-build.md) |
 | 4 Polish | Motion, unslop gate, UI/UX audit, QA, regression, Figma sync | [04-polish.md](references/04-polish.md) |
 | 5 Ship | Originality check, cold evaluator grade, fixes, re-grade, public repo, handover | [05-ship.md](references/05-ship.md) |
+
+## Extra depth, only when the project needs it
+
+Don't read these up front. Open one when its condition is met, and tell the user which you opened.
+
+| Open it when | Guide |
+|---|---|
+| The direction includes a real 3D object or place | [3d.md](references/3d.md) |
+| Scrolling is meant to tell a story | [scroll-stories.md](references/scroll-stories.md) |
+| There is a pricing or booking page, product proof, or AI doing work on screen | [page-types.md](references/page-types.md) |
+| The project needs generated pictures, illustration or a logo | [brand-images.md](references/brand-images.md) |
+| The product is a game or has a playable part (read it before Phase 1) | [games.md](references/games.md) |
+| The user wants a launch film or a moving demo | [launch-film.md](references/launch-film.md) |
+| The user asks for "the best", or names a score to reach | [quality-bar.md](references/quality-bar.md) |
+| None of the above is enough and a specialist is worth borrowing | [outside-skills.md](references/outside-skills.md) |
 
 ## The reference library
 

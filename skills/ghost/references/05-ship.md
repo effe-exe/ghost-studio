@@ -19,6 +19,13 @@ Then:
 4. **Re-grade with a fresh evaluator.** On TripUp the second grade went from 7.5 to 8 and
    found three deeper logic bugs the first never reached.
 
+If the user set a score to reach, judge with [quality-bar.md](quality-bar.md) and stop where it says.
+
+## Film (optional)
+
+If the user wants a launch film or a demo that plays itself, follow [launch-film.md](launch-film.md)
+once the grade is settled, so it shows the final build.
+
 ## Repo
 
 - Delete starter cruft (Vite's `App.css`, `react.svg`, `vite.svg`), name the package.
