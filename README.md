@@ -90,8 +90,10 @@ skills/ghost/
     ...
     05-ship.md
     web-guidance.md         when and how to use Modern Web Guidance
+    landing-techniques.md   how image-led landing pages get their feel, with recipes
     agent-briefs.md         prompt templates for every agent role
     lessons.md              every trap that cost time on TripUp, with the fix
+  components/               nine ready-made web components, with a demo page
   scripts/
     find-refs.mjs           search designs, app screens and apps; save with credits
     fetch-screenshots.mjs   App Store screenshots, for apps not in the catalogue
@@ -101,6 +103,14 @@ skills/ghost/
 `lessons.md` is worth reading on its own: a type check that checks nothing, a phone frame
 20px narrower than the device, an invisible card that stole taps from the button under it,
 and hardcoded data that broke the moment the product changed.
+
+## Components
+
+`skills/ghost/components/` holds nine pieces you can copy into any project, one file each and
+no dependencies: a curved image tunnel, rising and rolling text, tinted cards, two-ink photo
+prints, self-playing steps, a sliding image wall, a soft page edge and a glowing footer.
+`npx serve skills/ghost/components` opens the demo; the
+[components README](skills/ghost/components/README.md) lists every tag.
 
 ## Studio defaults
 
@@ -123,6 +133,10 @@ Phases 3 and 4 use
 [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) by Google Chrome
 and contributors, code under Apache 2.0 and guides under CC BY 4.0. It runs from npm; none
 of its files are included here.
+
+`landing-techniques.md` comes from studying the public pages of
+[HorizonX](https://horizonx.so/). It is described in our own words with original code; none
+of the site's code, text or images are included, and the project is not affiliated with it.
 
 References come from [ui-catalogue](https://github.com/effe-exe/ui-catalogue). Every
 design there belongs to its creator and every app screen to the company that makes the

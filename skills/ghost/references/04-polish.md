@@ -19,6 +19,7 @@ Give the agent 6-10 references first: `find-refs.mjs designs --section Motion` o
 `--tag "Micro interaction"` with the component words (sheet, tab, number, button). Read the
 descriptions, watch only the few that fit, and drop anything that loops or flashes.
 For how to build each one, search [Modern Web Guidance](web-guidance.md).
+On a landing page, take tokens and recipes from [landing-techniques.md](landing-techniques.md).
 
 The motion designer cannot see its own work if the browser pane is hidden. **Ask the
 user to check motion on a real device** - it's the one thing no agent can verify.

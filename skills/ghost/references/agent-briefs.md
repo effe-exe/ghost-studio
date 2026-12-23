@@ -89,7 +89,8 @@ Project `<path>`. Add micro-interactions without changing logic, copy or layout:
 drag-to-dismiss (scroll-aware), animated numbers, tab indicator via `layoutId`, screen and
 tab transitions, mount-only list staggers, press feedback, shared tokens in one file.
 Single-pass only, transform and opacity, honour reduced motion. References: `<catalogue
-motion picks with titles and files>` - take timing and choreography, not loops. You probably cannot see the
+motion picks with titles and files>` - take timing and choreography, not loops. On a
+landing page, also read `references/landing-techniques.md` in the skill folder. You probably cannot see the
 result - say so. Return changes per file and anything skipped.
 
 ## UI/UX audit (by measurement)

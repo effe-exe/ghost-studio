@@ -58,6 +58,9 @@ node $F designs --tag Fintech --tag "Light mode" --section Sites --limit 20 --co
 
 The user picks the ones that feel right; name them in the spec as the visual benchmark.
 
+For a landing page, showcase or catalogue, read [landing-techniques.md](landing-techniques.md)
+and propose one signature moment from it, or none, with the reason.
+
 Anchor it with unslop's five lines, derived from the product, never from trends:
 
 - **Product** - what it does and for whom, one sentence

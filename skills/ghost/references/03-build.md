@@ -1,6 +1,8 @@
 # Phase 3 - Build
 
 Read [lessons.md](lessons.md) and [web-guidance.md](web-guidance.md) first.
+For a landing page or showcase, also read [landing-techniques.md](landing-techniques.md)
+and check [components/](../components/README.md) before building an effect by hand.
 
 ## Scaffold it yourself, then fan out
 
