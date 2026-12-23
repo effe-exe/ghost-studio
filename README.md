@@ -95,10 +95,17 @@ skills/ghost/
     landing-content.md      what a landing page has to say, and in what order
     landing-techniques.md   how image-led landing pages get their feel, with recipes
     originality-check.md    proof that references informed the work and weren't copied
+    3d.md                   opened only when a project needs it, like the six below:
+    scroll-stories.md         scrolling that tells a story
+    page-types.md             pricing, booking, product proof, AI at work
+    brand-images.md           generated pictures, illustration sets, logo exploration
+    games.md                  feel, controls, testing and shipping a small game
+    launch-film.md            a short film or a demo that plays itself
+    quality-bar.md            "the best" turned into checks and an honest score
     outside-skills.md       specialist skills to borrow, and how to do it safely
     agent-briefs.md         prompt templates for every agent role
     lessons.md              every trap that cost time on TripUp, with the fix
-  components/               ten ready-made web components, with a demo page
+  components/               sixteen ready-made web components, with a demo page
   scripts/
     find-refs.mjs           search designs, app screens and apps; save with credits
     fetch-screenshots.mjs   App Store screenshots, for apps not in the catalogue
@@ -112,9 +119,11 @@ and hardcoded data that broke the moment the product changed.
 
 ## Components
 
-`skills/ghost/components/` holds ten pieces you can copy into any project, one file each and
+`skills/ghost/components/` holds sixteen pieces you can copy into any project, one file each and
 no dependencies: a curved image tunnel, rising and rolling text, tinted cards, two-ink photo
-prints, a drawing under the paint, self-playing steps, a sliding image wall, a soft page edge and a glowing footer.
+prints, a drawing under the paint, light that moves over a picture, ink that draws itself, a burn
+between two images, words that darken as you read, card edges that catch the light, sideways
+scenes, self-playing steps, a sliding image wall, a soft page edge and a glowing footer.
 `npx serve skills/ghost/components` opens the demo; the
 [components README](skills/ghost/components/README.md) lists every tag.
 
@@ -144,10 +153,11 @@ of its files are included here.
 [HorizonX](https://horizonx.so/). It is described in our own words with original code; none
 of the site's code, text or images are included, and the project is not affiliated with it.
 
-The motion check, the originality check, scroll chapters and the drawing under the paint were
-informed by [MengTo/Skills](https://github.com/MengTo/Skills) by Meng To, MIT. They are written
+The motion check, the originality check, the guides opened on demand (3D, scroll stories, page
+types, brand images, games, launch film, quality bar) and seven components (drawing under the
+paint, moving light, ink, burn, scroll-read text, edge light, scroll scenes) were informed by [MengTo/Skills](https://github.com/MengTo/Skills) by Meng To, MIT. They are written
 in our own words with our own code; none of its files are included. `outside-skills.md` lists
-five of its skills worth borrowing.
+the ones worth borrowing.
 
 References come from [ui-catalogue](https://github.com/effe-exe/ui-catalogue). Every
 design there belongs to its creator and every app screen to the company that makes the

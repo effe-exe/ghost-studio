@@ -1,6 +1,6 @@
 # Components
 
-Ten ready-made pieces for sites and landing pages. Each is one JavaScript file that defines
+Sixteen ready-made pieces for sites and landing pages. Each is one JavaScript file that defines
 a custom element: no dependencies, no build step. Written from scratch for Ghost Studio.
 
 | Tag | What it does | Good for |
@@ -11,6 +11,12 @@ a custom element: no dependencies, no build step. Written from scratch for Ghost
 | `<tint-card>` | The caption takes a faint tint from the image; optional video on hover | Grids of very different images |
 | `<print-image>` | A photo in two inks (dots, dither, lines) with a lens onto the original | Editorial images, covers |
 | `<sketch-reveal>` | Brush over a picture to uncover the pencil drawing under it | Paintings, illustration, craft, food |
+| `<paint-light>` | A lamp follows the pointer and the picture's surface catches it | Paintings, texture, product close-ups |
+| `<ink-in>` | A drawing inks itself in, once, when it comes into view | Line drawings, maps, diagrams |
+| `<burn-swap>` | One picture burns away to show the next, on a press | Before and after, a reveal |
+| `<scrub-text>` | Words darken as the paragraph is scrolled | One statement worth reading slowly |
+| `<edge-light>` | Card borders near the pointer catch its light | Grids on dark pages |
+| `<scroll-scenes>` | Scenes that travel sideways or fade as the page scrolls | A story in three to six parts |
 | `<auto-steps>` | Steps that play one at a time beside a live scene | "How it works" |
 | `<image-wall>` | Columns of images that pass each other on scroll | A closing section |
 | `<edge-blur>` | The page melts into the edge of the window | Galleries, short pages |
@@ -18,7 +24,7 @@ a custom element: no dependencies, no build step. Written from scratch for Ghost
 
 ## See them
 
-`index.html` shows all ten. Browsers block modules opened as plain files, so serve the folder:
+`index.html` shows all sixteen. Browsers block modules opened as plain files, so serve the folder:
 
 ```bash
 npx serve skills/ghost/components
@@ -35,7 +41,7 @@ npx serve skills/ghost/components
    the tag declared in `JSX.IntrinsicElements`.
 
 Restyle before shipping: colours, radius, height and type come from the project's tokens,
-not from the demo. Use two or three on a page, not all ten
+not from the demo. Use two or three on a page, not all sixteen
 ([landing-techniques.md](../references/landing-techniques.md) says how to choose).
 
 ## What they all do
@@ -50,7 +56,11 @@ not from the demo. Use two or three on a page, not all ten
   server; otherwise the plain image shows.
 
 A page can hold about a dozen WebGL canvases before browsers drop the oldest. Keep
-`<print-image>` to a few per page.
+`<print-image>` and `<paint-light>` to a few per page. `<ink-in>` and `<burn-swap>` play once and
+`<ink-in>` then gives its canvas back.
+
+`<scroll-scenes>` needs ancestors without `overflow: hidden` (use `overflow: clip`). When a scene
+is taller than the window, or motion is reduced, its scenes stack down the page instead.
 
 ## Credit
 
