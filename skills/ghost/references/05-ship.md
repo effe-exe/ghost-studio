@@ -16,7 +16,7 @@ Then:
 1. Tell the user the score and the top fixes, honestly, including praise worth keeping.
 2. Separate **bugs** (fix them) from **taste calls** (the user decides).
 3. Fix, verify, redeploy.
-4. **Re-grade with a fresh evaluator.** On TripUp the second grade went from 7.5 to 8 and
+4. **Re-grade with a fresh evaluator.** On one project the second grade went from 7.5 to 8 and
    found three deeper logic bugs the first never reached.
 
 If the user set a score to reach, judge with [quality-bar.md](quality-bar.md) and stop where it says.
