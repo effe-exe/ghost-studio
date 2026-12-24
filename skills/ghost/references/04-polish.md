@@ -69,7 +69,7 @@ different options, change toggles.
 
 ## 6. Regression QA
 
-Anything changed after QA signed off gets its own focused pass. On TripUp, three of the
+Anything changed after QA signed off gets its own focused pass. On one project, three of the
 worst bugs (a white-screen crash, a stalled poll, a banner naming the wrong winner) were
 in code written after the first QA pass.
 

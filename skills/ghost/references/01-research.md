@@ -20,7 +20,7 @@ and one anti-pattern):
 Then a feature synthesis (for each core job: adopt / improve / replace, and why), 5-8
 retention patterns that suit the audience, and a positioning one-pager.
 
-The explicit COPY / IMPROVE / DIVERGE verdicts were what the TripUp assessor called the
+The explicit COPY / IMPROVE / DIVERGE verdicts were what one project's assessor called the
 best artefact in the pack. Make the verdicts land in the design later and point to them.
 
 ## 2. Competitor screenshots → `studio/references/<app>/`
@@ -93,7 +93,7 @@ The user's no-flashing and no-emoji rules go into the spec as hard constraints.
 - **The wireflow screens, ≤10**, each with purpose, layout top to bottom, real content,
   states and state changes, actions and where they lead, and a short design-rationale
   annotation that will go on the Figma card
-- Tap-count audit against the main incumbent (TripUp: WhatsApp and Splitwise)
+- Tap-count audit against the main incumbent (for a group-travel app: WhatsApp and Splitwise)
 - Real-time and notification patterns, and how the prototype will fake them
 - Retention and delight hooks
 - Edge cases to annotate
@@ -105,9 +105,9 @@ The user's no-flashing and no-emoji rules go into the spec as hard constraints.
 Before the gate, read all three documents yourself:
 
 - Do the numbers add up? Recompute every total, share and balance.
-- Do the documents agree? (On TripUp the tab bar was defined two different ways.)
+- Do the documents agree? (On one project the tab bar was defined two different ways.)
 - Does every scenario beat map to a screen?
-- Note anything the scenario leaves awkward for the demo (TripUp: the protagonist ended
+- Note anything the scenario leaves awkward for the demo (on one project the protagonist ended
   at a zero balance, so she never saw the payment screen) and plan how to show it.
 
 **Gate:** give the user a short digest of the direction, the screen list and the key

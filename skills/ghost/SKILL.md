@@ -1,6 +1,6 @@
 ---
 name: ghost
-description: Run a full product-design-to-build pipeline for a new app or website, the way a small studio would, with the work shipping under the user's name - competitor research with real app flows and credited references from ui-catalogue (5,600+ designs, 66,000+ app screens), an art direction, a Figma file (exploration, atomic design system, wireflow, hi-fi), a coded and deployed prototype, then motion, unslop, measurement-based UI/UX audit, QA, a cold evaluator grade and a ship-ready repo. Use when the user wants to design and build an app, website, prototype or design-task submission end to end, says "start a new app/project like TripUp", "do the full studio process", "from inspiration to final build", or invokes /ghost or /app-studio (the old name). Not for a one-off screen fix (use unslop) or pure code work with no design phase.
+description: Run a full product-design-to-build pipeline for a new app or website, the way a small studio would, with the work shipping under the user's name - competitor research with real app flows and credited references from ui-catalogue (5,600+ designs, 66,000+ app screens), an art direction, a Figma file (exploration, atomic design system, wireflow, hi-fi), a coded and deployed prototype, then motion, unslop, measurement-based UI/UX audit, QA, a cold evaluator grade and a ship-ready repo. Use when the user wants to design and build an app, website, prototype or design-task submission end to end, says "start a new app/project", "do the full studio process", "from inspiration to final build", or invokes /ghost or /app-studio (the old name). Not for a one-off screen fix (use unslop) or pure code work with no design phase.
 license: CC-BY-4.0
 metadata:
   author: Federico Vietti
@@ -17,9 +17,9 @@ Ghost Studio (formerly app-studio) was created by Federico Vietti
 ([@effe-exe](https://github.com/effe-exe)). It is licensed under CC BY 4.0, so keep this
 credit in any copy or adaptation.
 
-A reusable pipeline for taking a product from a brief to a shipped, graded build. It is
-the process behind [TripUp](https://github.com/effe-exe/tripup-prototype) (Figma file, live
-prototype and public repo), which a cold AI evaluator given only the brief graded 8/10. The user is the creative director and art director; you are the
+A reusable pipeline for taking a product from a brief to a shipped, graded build.
+[Molletta](https://github.com/effe-exe/ghost-studio/tree/main/examples/molletta) is an example
+of what comes out. The user is the creative director and art director; you are the
 studio that runs research, design production, engineering and QA under their direction.
 
 **The user owns the design. The studio is the ghost.** They set the direction and make every taste call. You
@@ -73,7 +73,7 @@ the build and polish. How and what to pull per phase: [references/00-catalogue.m
 References inform, the user's direction decides; credit every one.
 
 Agent prompt templates for every role are in [references/agent-briefs.md](references/agent-briefs.md).
-Every gotcha that cost time on TripUp is in [references/lessons.md](references/lessons.md) -
+Every gotcha that cost time on past projects is in [references/lessons.md](references/lessons.md) -
 **read it before Phase 3**, it will save hours.
 
 ## Phase 0 - Kickoff

@@ -16,7 +16,7 @@ shared files:
 2. **Tokens** in `src/index.css` under `@theme`, named exactly like the Figma variables.
 3. **Types** for the domain model.
 4. **Mock data** from the UX spec, with real photos copied into `src/assets`.
-5. **Pure logic** in its own module (TripUp: `balances.ts` computed shares, net balances
+5. **Pure logic** in its own module (in a bill-splitting app, `balances.ts` computed shares, net balances
    and a min-cash-flow debt consolidation). Results are *derived* from the data, never
    hardcoded - an assessor will check, and a demo that wanders off script must still tell
    the truth.

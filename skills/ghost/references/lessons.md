@@ -1,6 +1,6 @@
 # Lessons
 
-Every item here cost real time on TripUp. Each one is the symptom, the cause, and the fix.
+Every item here cost real time on a real project. Each one is the symptom, the cause, and the fix.
 
 ## Verification
 
@@ -21,7 +21,7 @@ displayed, `requestAnimationFrame` never fires: framer-motion elements sit at th
   `MotionGlobalConfig.skipAnimations = true` lets some `AnimatePresence` trees settle.
 - Patching `window.requestAnimationFrame` does not help; framer captures it at load.
 - Say plainly in every report that motion is unverified, and ask the user to check it on
-  a device. On TripUp the user confirmed "motion is good" - no agent could have.
+  a device. On one project the user confirmed "motion is good" - no agent could have.
 
 **`javascript_tool` shares one scope.** Re-declaring a `const` across calls throws.
 Assign to `window.__x` instead.
@@ -32,7 +32,7 @@ your fix added.
 ## Layout and interaction
 
 **Invisible overlays eat taps.** A card animated to `opacity: 0` still receives pointer
-events. TripUp's poll result card flew away invisibly and sat over the footer; it was
+events. One app's poll result card flew away invisibly and sat over the footer; it was
 narrower than the button, so the button's edges worked and its label didn't. Put
 `pointer-events-none` on every decorative layer (cards that animate away, confetti,
 stamps), and hit-test CTAs with `elementFromPoint`.
@@ -59,7 +59,7 @@ buttons came in at 30-40px. A `.hit44` class with a centred `::after` sized
 
 ## Data and logic
 
-**Hardcoded data drifts the moment the product changes.** On TripUp:
+**Hardcoded data drifts the moment the product changes.** In a group-travel app:
 - Scripted votes were keyed to three restaurant IDs; when a session had other places the
   votes were dropped, the poll stalled at 5/6 and never closed.
 - The poll-close banner announced a fixed winner even when another place won.
