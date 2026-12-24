@@ -31,7 +31,7 @@ move them into Exploration rows. Resize to the phone aspect and round the corner
 ## Wireflow
 
 - ≤10 frames. If the built product has grown, merge frames rather than exceed ten
-  (TripUp merged poll-closed into live voting, and the settle board into balances, to make
+  (a group-travel app merged poll-closed into live voting, and the settle board into balances, to make
   room for the AI planner and Memories).
 - Real content from the UX spec, every frame.
 - Draw state changes, don't assert them: if the scenario says "the app notifies everyone",
@@ -64,9 +64,9 @@ component, not the instance.
 ## Keeping Figma true to the build (Phase 4)
 
 Once the app ships, the brief's "does the prototype match the design" question cuts both
-ways. Sync Figma to the code: TripUp rendered the real avatar SVGs server-side from the
-app's own `node_modules`, confirmed them byte-identical to the live site, and imported
-them with `createNodeFromSvg`.
+ways. Sync Figma to the code: on one project the real avatar SVGs were rendered server-side
+from the app's own `node_modules`, checked byte for byte against the live site, and imported
+with `createNodeFromSvg`.
 
 ---
 

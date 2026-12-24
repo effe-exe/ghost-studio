@@ -13,9 +13,12 @@ It studies before it draws. Every phase pulls real, credited references from
 66,846 captioned screens. Full competitor flows, mood boards and motion references come
 from there, not from whatever the model remembers.
 
-It is the process behind [TripUp](https://github.com/effe-exe/tripup-prototype)
-([live prototype](https://tripup-prototype.netlify.app)), a group-travel app designed and
-built in under a week. A cold evaluator that saw only the brief graded it 8/10.
+## An example
+
+[Molletta](examples/molletta) tells you when to hang the laundry out and when to take it in
+before it rains. It was researched, drawn in Figma and built with this skill in one night.
+
+<a href="examples/molletta"><img src="examples/molletta/screens.png" alt="Six screens of Molletta: when to hang the laundry, choosing the clothes, drying times, a hoodie that will not dry in time, everything dry, everything in before the rain." width="100%"></a>
 
 *Formerly app-studio. Old links redirect here, and `/app-studio` still triggers it.*
 
@@ -104,7 +107,7 @@ skills/ghost/
     quality-bar.md            "the best" turned into checks and an honest score
     outside-skills.md       specialist skills to borrow, and how to do it safely
     agent-briefs.md         prompt templates for every agent role
-    lessons.md              every trap that cost time on TripUp, with the fix
+    lessons.md              every trap that cost time on a real project, with the fix
   components/               sixteen ready-made web components, with a demo page
   scripts/
     find-refs.mjs           search designs, app screens and apps; save with credits
