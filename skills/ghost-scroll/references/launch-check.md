@@ -40,7 +40,8 @@ minors, the user asks a professional.
   videos. Each one is a third party that receives the visitor's address. Remove what isn't needed.
 - **Nothing that needs consent loads before consent**: check cookies, localStorage and requests
   before touching the banner, after "Reject", and after "Accept".
-- "Reject" is as easy to find as "Accept". The choice can be changed later from the footer.
+- "Reject" is as easy to find as "Accept". Scrolling is not consent. In Italy, wait six months
+  before asking again somebody who said no. The choice can be changed later from the footer.
 - **No tracking and no optional storage? Then no banner.** Say so in the privacy page. The best
   cookie banner is not needing one.
 - Privacy page in the visitor's language: who you are and how to reach you, what is collected, why
@@ -57,7 +58,7 @@ minors, the user asks a professional.
   it isn't legal clearance.
 - Fonts, sounds, music, icons: licence saved in the project.
 - AI-made pictures are declared where people can see it. In the EU, realistic scenes that could be
-  taken for real must be labelled.
+  taken for real must be labelled (AI Act, article 50, applied since 2 August 2026).
 - An invented business says it is invented. No made-up reviews, prices presented as real, or
   "as seen in".
 - A real business shows its legal details (in Italy: name, address, VAT number).
