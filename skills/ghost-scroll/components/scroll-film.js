@@ -24,8 +24,8 @@ scroll-film[live] .sf-stage>section[inert]{visibility:hidden}
 scroll-film[live] .sf-stage>section>picture:first-child,scroll-film[live] .sf-stage>section>img:first-child{display:none}`;
 
 class Packs {
-  constructor(base, name, scenes, version, wake) {
-    Object.assign(this, { base, name, scenes, version, wake, blobs: [], ready: new Map(), busy: new Set(), start: [0] });
+  constructor(base, name, scenes, version, type, wake) {
+    Object.assign(this, { base, name, scenes, version, type, wake, blobs: [], ready: new Map(), busy: new Set(), start: [0] });
     for (const n of scenes) this.start.push(this.start.at(-1) + n);
   }
   async load(from) {                                    // nearest clip first
@@ -38,7 +38,7 @@ class Packs {
         const b = await r.arrayBuffer(), n = new DataView(b).getUint32(0, true);
         let o = 4 + n;
         JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, n))).forEach((len, k) => {
-          this.blobs[this.start[i] + k] = new Blob([new Uint8Array(b, o, len)], { type: 'image/webp' }); o += len;
+          const at = this.start[i] + k; this.blobs[at] = len ? new Blob([new Uint8Array(b, o, len)], { type: this.type }) : this.blobs[at - 1]; o += len;
         });
         this.wake();
       } catch { /* the stills stay on screen for this clip */ }
@@ -90,7 +90,7 @@ class ScrollFilm extends HTMLElement {
     this.stills = this.scenes.map((s) => { const el = s.querySelector('img'), im = new Image(); im.onload = () => this.wake(); if (el) { im.src = el.closest('picture')?.querySelector(`source[data-set="${name}"]`)?.srcset || el.src; } return im; });
     this.map ??= fetch(this.base + 'manifest.json').then((r) => r.ok ? r.json() : null).catch(() => null);
     const m = await this.map; if (!m?.[name] || !this.live || this.packs || (this.wide.matches ? 'o' : 'v') !== name) return;
-    this.packs = new Packs(this.base, name, m[name].scene, m.versione, () => this.wake()); this.packs.load(Math.min(this.last - 1, Math.floor(this.pos)));
+    this.packs = new Packs(this.base, name, m[name].scene, m.versione, m.tipo || 'image/webp', () => this.wake()); this.packs.load(Math.min(this.last - 1, Math.floor(this.pos)));
   }
   measure() {
     const d = Math.min(devicePixelRatio || 1, 2), w = Math.round(this.stage.clientWidth * d), h = Math.round(this.stage.clientHeight * d);
