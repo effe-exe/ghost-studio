@@ -7,15 +7,15 @@ const MOSSE = scene.length - 1, PASSO = 1.45;           // schermi di scroll per
 const risparmio = navigator.connection?.saveData;
 let lato, film, fermi = [], pos = 0, meta = 0, giro = 0, chiave = '', sveglio = false;
 
-// I fotogrammi arrivano a pacchi, una scena per file: [lunghezza indice][indice JSON][immagini]
+// I fotogrammi arrivano a pacchi, una scena per file: [lunghezza indice][indice JSON][immagini]; lunghezza 0 = stesso disegno di prima
 class Film {
-  constructor(m, lato) { Object.assign(this, m[lato]); this.lato = lato; this.ver = m.versione; this.blob = []; this.pronti = new Map(); this.attesa = new Set(); this.inizio = [0]; for (const n of this.scene) this.inizio.push(this.inizio.at(-1) + n); }
+  constructor(m, lato) { Object.assign(this, m[lato]); this.lato = lato; this.ver = m.versione; this.tipo = m.tipo; this.blob = []; this.pronti = new Map(); this.attesa = new Set(); this.inizio = [0]; for (const n of this.scene) this.inizio.push(this.inizio.at(-1) + n); }
   async carica(da) {
     const ordine = [...this.scene.keys()].sort((a, b) => Math.abs(a - da) - Math.abs(b - da) || b - a);
     for (const i of ordine) { if (this.chiuso) return; try {
       const r = await fetch(`/film/${this.lato}-${i + 1}.bin?v=${this.ver}`); if (!r.ok) throw 0;
       const b = await r.arrayBuffer(), d = new DataView(b), n = d.getUint32(0, true), idx = JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, n)));
-      let o = 4 + n; idx.forEach((l, k) => { this.blob[this.inizio[i] + k] = new Blob([new Uint8Array(b, o, l)], { type: 'image/webp' }); o += l; });
+      let o = 4 + n; idx.forEach((l, k) => { const j = this.inizio[i] + k; this.blob[j] = l ? new Blob([new Uint8Array(b, o, l)], { type: this.tipo }) : this.blob[j - 1]; o += l; });
       sveglia(); } catch { /* resta l'immagine ferma */ } }
   }
   // mossa k, avanzamento q: indice del fotogramma
