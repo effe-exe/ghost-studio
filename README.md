@@ -20,6 +20,25 @@ before it rains. It was researched, drawn in Figma and built with this skill in 
 
 <a href="examples/molletta"><img src="examples/molletta/screens.png" alt="Six screens of Molletta: when to hang the laundry, choosing the clothes, drying times, a hoodie that will not dry in time, everything dry, everything in before the rain." width="100%"></a>
 
+## Ghost Scroll: a site whose scroll plays a film
+
+<a href="skills/ghost-scroll"><img src="assets/ghost-scroll.svg" alt="Ghost Scroll. You scroll. The film moves." width="100%"></a>
+
+A second skill, made to work with [Higgsfield](https://higgsfield.ai). You approve a story of six
+or seven drawings, Kling animates the way from one to the next, and the page plays the film under
+the visitor's thumb, forward and back. It includes the prompts, a small `<scroll-film>` component
+with no dependencies, and the check to run before a site goes public.
+
+Live example: [Fiammabassa](https://fiammabassa.effedotexe.com), an invented café whose barista
+fights with a moka. Code in [examples/fiammabassa](examples/fiammabassa).
+
+```bash
+cp -r ghost-studio/skills/ghost-scroll ~/.claude/skills/
+```
+
+Then type `/ghost-scroll`. The pictures and clips use your own Higgsfield credits, and the skill
+tells you the total before it spends any.
+
 *Formerly app-studio. Old links redirect here, and `/app-studio` still triggers it.*
 
 ## The run

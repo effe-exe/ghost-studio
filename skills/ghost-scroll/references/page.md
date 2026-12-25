@@ -9,8 +9,11 @@ drawn on a canvas show the exact frame in both directions. Twelve a second is en
 animation: that is how it is made. Photographic films need more frames and weigh more.
 
 ```
-python3 scripts/pack-film.py --out site/film --set v:720x1280:62 v1.mp4 … --set o:1440x810:62 o1.mp4 …
+python3 scripts/pack-film.py --out site/film --set v:720x1276:37 v1.mp4 … --set o:1440x810:40 o1.mp4 …
 ```
+
+AVIF at quality 37 to 40 kept ink lines clean at about 25 KB a frame; WebP needed almost twice
+that. On Fiammabassa: 9.3 MB for a phone, 11.7 MB for a desktop, six clips of five seconds.
 
 One pack per clip, so the first clip is ready while the others travel. The visitor downloads only
 the set for their screen. Serve the packs as they are, with a long cache and the version number in
@@ -41,6 +44,14 @@ look like a button to somebody who has never read a manga.
 
 One interactive moment is worth more than three: something the visitor does with a thumb that
 says the same as the product. Give it a keyboard way and an ending without punishment.
+
+## Two traps
+
+- Some hosts and proxies write their own script into your HTML. With a strict
+  Content-Security-Policy the browser blocks it, but look for it: compare the page served with the
+  page you built, and send `Cache-Control: no-transform` if they differ.
+- On a phone the last scene needs the most room: product, one line, one button. Look at that
+  scene first at 320 px.
 
 ## Without motion
 
