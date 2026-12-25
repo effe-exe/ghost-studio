@@ -29,8 +29,9 @@ a{color:inherit}img,svg{display:block}
 .colpo:active,.colpo.giu{transform:translate(4px,7px) scale(1.03,.9);transition-duration:.04s;--raggi:260% 900%}.colpo:active::before,.colpo.giu::before{inset:-2px;transition-duration:.04s}
 
 .suono{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 6px;background:none;border:0;color:var(--carta);font:900 .95rem Zen,sans-serif;cursor:pointer;-webkit-text-stroke:4px var(--notte);paint-order:stroke fill}.suono[hidden]{display:none}
-.suono i{flex:none;width:28px;height:24px;filter:drop-shadow(0 0 0 var(--notte));background:linear-gradient(var(--c,var(--carta)) 0 0) 0 50%/5px var(--a,5px) no-repeat,linear-gradient(var(--c,var(--carta)) 0 0) 33% 50%/5px var(--b,5px) no-repeat,linear-gradient(var(--c,var(--carta)) 0 0) 67% 50%/5px var(--a,5px) no-repeat,linear-gradient(var(--c,var(--carta)) 0 0) 100% 50%/5px var(--b,5px) no-repeat;outline:5px solid var(--notte);background-color:var(--notte)}
-.suono[aria-pressed=true] i{--c:var(--giallo);--a:12px;--b:22px}
+.suono svg{flex:none;width:32px;overflow:visible;stroke:var(--notte);stroke-width:2.5;stroke-linejoin:round}.suono .cassa{fill:var(--carta)}
+.suono .onde,.suono .no{fill:none;stroke:var(--carta);stroke-width:3.5;stroke-linecap:round}.suono svg{filter:drop-shadow(1px 0 0 var(--notte)) drop-shadow(-1px 0 0 var(--notte)) drop-shadow(0 1px 0 var(--notte)) drop-shadow(0 -1px 0 var(--notte))}
+.suono .onde,.suono[aria-pressed=true] .no{display:none}.suono[aria-pressed=true] .onde{display:block;stroke:var(--giallo)}.suono[aria-pressed=true] .cassa{fill:var(--giallo)}
 
 /* storia, senza script: una scena sotto l'altra */
 .scena{position:relative;min-height:100svh;display:grid}
@@ -97,3 +98,5 @@ footer{padding:30px var(--margine) calc(34px + env(safe-area-inset-bottom));disp
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(max-width:480px){.suono span{position:absolute;clip-path:inset(50%)}.suono{padding:0 4px}.marchio span{font-size:.95rem}.testa{gap:8px}#prova .guida{margin-bottom:24px}.due{gap:8px}.misura{height:200px}}
+/* ultima scena sul telefono: parole in cielo, bottone in basso, la tazza resta libera */
+@media(max-aspect-ratio:1/1){.fine .testo{align-self:stretch;margin:calc(var(--testa) + 14px) var(--margine) calc(26px + env(safe-area-inset-bottom));padding:0;max-width:none;width:calc(100vw - 2*var(--margine) - 92px);display:flex;flex-direction:column;align-items:flex-start;background:none}.fine .testo::before,.fine .testo::after{content:none}.fine .testo h2{font-size:clamp(2.4rem,11.5vw,5rem)}.fine .testo .colpo{margin:auto 0 0;padding:0 20px;font-size:clamp(1rem,4.6vw,1.3rem)}}
