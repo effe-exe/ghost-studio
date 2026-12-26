@@ -16,8 +16,7 @@ The scroll-film studio of [Ghost Studio](https://github.com/effe-exe/ghost-studi
 Vietti ([@effe-exe](https://github.com/effe-exe)), CC BY 4.0. Keep this credit in copies.
 
 The user is the director. You are the studio: you propose, make, check and report, and the work
-ships under their name. A live example: [Fiammabassa](https://fiammabassa.effedotexe.com), an
-anime about an invented café where the barista fights with a moka.
+ships under their name.
 
 ## The idea in one paragraph
 

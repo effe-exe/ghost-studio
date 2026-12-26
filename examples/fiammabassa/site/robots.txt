@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://fiammabassa.effedotexe.com/sitemap.xml

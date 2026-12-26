@@ -29,9 +29,6 @@ or seven drawings, Kling animates the way from one to the next, and the page pla
 the visitor's thumb, forward and back. It includes the prompts, a small `<scroll-film>` component
 with no dependencies, and the check to run before a site goes public.
 
-Live example: [Fiammabassa](https://fiammabassa.effedotexe.com), an invented café whose barista
-fights with a moka. Code in [examples/fiammabassa](examples/fiammabassa).
-
 ```bash
 cp -r ghost-studio/skills/ghost-scroll ~/.claude/skills/
 ```
