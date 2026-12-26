@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Ghost Studio. A whole design studio you never see. The work ships under your name." width="100%"></p>
+<p align="center"><img src="assets/ghost-studio-intro.webp" alt="A chrome ghost runs a design studio. You type /ghost and describe an app. It has 5,627 real designs to study before it draws, works in Figma, writes the code, measures every detail and waits for your go. Molletta, a laundry app, was built this way in one night." width="100%"></p>
 
 # Ghost Studio
 
@@ -7,6 +7,8 @@
 A Claude Code skill that runs a whole design studio for you: research, art direction, a
 Figma file, a coded prototype, polish, QA and a graded, ship-ready repo. You direct.
 The studio works unseen, and the design ships under your name.
+
+**Free for Claude Code.** [Install it](#install), type `/ghost` and describe your app.
 
 It studies before it draws. Every phase pulls real, credited references from
 [ui-catalogue](https://github.com/effe-exe/ui-catalogue): 5,627 designs and 192 apps with
