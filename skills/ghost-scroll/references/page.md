@@ -13,7 +13,7 @@ python3 scripts/pack-film.py --out site/film --set v:720x1276:37 v1.mp4 … --se
 ```
 
 AVIF at quality 37 to 40 kept ink lines clean at about 25 KB a frame; WebP needed almost twice
-that. On Fiammabassa: 9.3 MB for a phone, 11.7 MB for a desktop, six clips of five seconds.
+that. On our first site: 9.3 MB for a phone, 11.7 MB for a desktop, six clips of five seconds.
 
 One pack per clip, so the first clip is ready while the others travel. The visitor downloads only
 the set for their screen. Serve the packs as they are, with a long cache and the version number in
