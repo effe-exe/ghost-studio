@@ -57,6 +57,8 @@ Don't read these up front. Open one when its condition is met, and tell the user
 | Scrolling is meant to tell a story | [scroll-stories.md](references/scroll-stories.md) |
 | There is a pricing or booking page, product proof, or AI doing work on screen | [page-types.md](references/page-types.md) |
 | The project needs generated pictures, illustration or a logo | [brand-images.md](references/brand-images.md) |
+| The product is a native app for iOS or Android (read it before Phase 2) | [native-app.md](references/native-app.md) |
+| The product already has users, or more than four agents build at once (read it before Phase 1) | [live-product.md](references/live-product.md) |
 | The product is a game or has a playable part (read it before Phase 1) | [games.md](references/games.md) |
 | The user wants a launch film or a moving demo | [launch-film.md](references/launch-film.md) |
 | The user asks for "the best", or names a score to reach | [quality-bar.md](references/quality-bar.md) |

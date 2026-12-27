@@ -116,10 +116,12 @@ skills/ghost/
     landing-content.md      what a landing page has to say, and in what order
     landing-techniques.md   how image-led landing pages get their feel, with recipes
     originality-check.md    proof that references informed the work and weren't copied
-    3d.md                   opened only when a project needs it, like the six below:
+    3d.md                   opened only when a project needs it, like the eight below:
     scroll-stories.md         scrolling that tells a story
     page-types.md             pricing, booking, product proof, AI at work
     brand-images.md           generated pictures, illustration sets, logo exploration
+    native-app.md             iOS and Android apps: a stand-in server, looking at every state, traps
+    live-product.md           redesigning a product people already use, with many agents at once
     games.md                  feel, controls, testing and shipping a small game
     launch-film.md            a short film or a demo that plays itself
     quality-bar.md            "the best" turned into checks and an honest score
