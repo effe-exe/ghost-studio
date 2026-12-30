@@ -110,6 +110,10 @@ Before the gate, read all three documents yourself:
 - Note anything the scenario leaves awkward for the demo (on one project the protagonist ended
   at a zero balance, so she never saw the payment screen) and plan how to show it.
 
+**Gate for landing pages and short sites:** the user sees three moving first screens (phone and
+computer) that differ in idea, and picks one, before the rest of the page is built. Why:
+[lessons.md](lessons.md), "Direction".
+
 **Gate:** give the user a short digest of the direction, the screen list and the key
 decisions, show the mood board for their picks, and ask them to pick the hi-fi screens.
 

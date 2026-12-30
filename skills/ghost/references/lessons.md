@@ -2,6 +2,24 @@
 
 Every item here cost real time on a real project. Each one is the symptom, the cause, and the fix.
 
+## Direction
+
+**Guides read, references skipped.** (30 December 2026) A landing page was built in one pass from
+the written rules, after two quick searches and four images. It was correct, tidy, and rejected on
+sight: "we have a library of thousands of examples and you come with that?" Rules prevent faults,
+they don't give an idea. Before any page code, also on a rush job or a single landing page:
+- Look at 40 or more catalogue pictures as contact sheets, across at least three searches (same
+  goal, same feeling, same kind of motion), and watch the best eight as clips, not posters.
+- Write three directions that differ in idea, not in colour. One sentence each: what happens on
+  the screen that nobody has seen on this subject. If the sentence describes a layout, start over.
+- Build only the three first screens, phone and computer, moving. Have them judged cold beside
+  the references, fix the top fault of each, then the user picks. No full page before that.
+
+**A look can't replace the offer.** In the same round the most beautiful opening came last for
+likely sign-ups: no face, no proof, a slogan any course could use. On a page that has to convert,
+check on the phone's first screen: who is speaking, what I get, what it costs me in time and data,
+one button.
+
 ## Verification
 
 **"Type-clean" that checks nothing.** `npx tsc --noEmit` at the root of a Vite project
